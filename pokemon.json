@@ -621,7 +621,7 @@
       "xxl": "2026-01-01",
       "shadow": "2026-01-01",
       "purified": "2026-01-01",
-      "dynamax": "2026-12-21",
+      "dynamax": null,
       "gigantamax": null,
       "mega": null
     },
@@ -644,7 +644,7 @@
       "xxl": "2026-01-01",
       "shadow": "2026-01-01",
       "purified": "2026-01-01",
-      "dynamax": "2026-12-21",
+      "dynamax": null,
       "gigantamax": null,
       "mega": null
     },
@@ -23632,7 +23632,7 @@
       "releaseDate": "2026-01-01",
       "shiny": null,
       "lucky": null,
-      "dynamax": null
+      "dynamax": "2026-12-21"
     },
     {
       "id": 497924794,
@@ -23645,7 +23645,7 @@
       "releaseDate": "2026-01-01",
       "shiny": null,
       "lucky": null,
-      "dynamax": null
+      "dynamax": "2026-12-21"
     },
     {
       "id": 1778956516,
