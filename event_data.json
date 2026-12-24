@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastUpdate": "2026-12-16",
+  "lastUpdate": "2026-12-24",
   "count": 328,
-  "shinyCount": 311,
+  "shinyCount": 315,
   "eventPokemon": [
     {
       "dexNum": 1,
@@ -1638,8 +1638,8 @@
       "name": "Tangela",
       "form": "Holiday attire",
       "regularImageUrl": "https://static.wikia.nocookie.net/pokemongo/images/a/a0/Tangela_holiday.png/revision/latest/scale-to-width-down/98?cb=20261125125005",
-      "shinyImageUrl": null,
-      "hasShiny": false,
+      "shinyImageUrl": "https://static.wikia.nocookie.net/pokemongo/images/9/94/Tangela_holiday_shiny.png/revision/latest/scale-to-width-down/98?cb=20261125125448",
+      "hasShiny": true,
       "id": 2142278892
     },
     {
@@ -2070,8 +2070,8 @@
       "name": "Wooper",
       "form": "Holiday attire",
       "regularImageUrl": "https://static.wikia.nocookie.net/pokemongo/images/c/cd/Wooper_paldean_holiday.png/revision/latest/scale-to-width-down/98?cb=20261125125226",
-      "shinyImageUrl": null,
-      "hasShiny": false,
+      "shinyImageUrl": "https://static.wikia.nocookie.net/pokemongo/images/8/87/Wooper_paldean_holiday_shiny.png/revision/latest/scale-to-width-down/98?cb=20261125125324",
+      "hasShiny": true,
       "id": 2142278893
     },
     {
@@ -2529,8 +2529,8 @@
       "name": "Tangrowth",
       "form": "Holiday attire",
       "regularImageUrl": "https://static.wikia.nocookie.net/pokemongo/images/2/2a/Tangrowth_holiday.png/revision/latest/scale-to-width-down/98?cb=20261125125045",
-      "shinyImageUrl": null,
-      "hasShiny": false,
+      "shinyImageUrl": "https://static.wikia.nocookie.net/pokemongo/images/4/42/Tangrowth_holiday_shiny.png/revision/latest/scale-to-width-down/98?cb=20261125125524",
+      "hasShiny": true,
       "id": 2142278894
     },
     {
@@ -2934,8 +2934,8 @@
       "name": "Clodsire",
       "form": "Holiday attire",
       "regularImageUrl": "https://static.wikia.nocookie.net/pokemongo/images/6/68/Clodsire_holiday.png/revision/latest/scale-to-width-down/98?cb=20261125125128",
-      "shinyImageUrl": null,
-      "hasShiny": false,
+      "shinyImageUrl": "https://static.wikia.nocookie.net/pokemongo/images/3/36/Clodsire_holiday_shiny.png/revision/latest/scale-to-width-down/98?cb=20261125125408",
+      "hasShiny": true,
       "id": 2142278895
     },
     {
